@@ -6796,7 +6796,7 @@ date,underlying,svix30,atm30,spot,near_expiry,near_days,near_vol,next_expiry,nex
 2026-12-04,AAK,19.93,19.29,177.26,Dec-26,14.0,20.42,Jan-27,42.0,19.81,24,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,ABB,24.89,24.88,860.73,30-Dec-26,26.0,24.41,Jan-27,42.0,25.78,181,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,ADDTB,21.51,22.33,339.44,Dec-26,14.0,22.59,Jan-27,42.0,21.24,46,NordicDerivatives-pretrade-2026-12-04T1724
-2026-12-04,ALFA,20.94,20.24,558.16,Dec-26,14.0,21.45,Jan-27,42.0,20.80,71,NordicDerivatives-pretrade-2026-12-04T1724
+2026-12-04,ALFA,20.94,20.24,558.16,Dec-26,14.0,21.45,Jan-27,42.0,20.81,71,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,ASSAB,17.88,17.29,412.47,Dec-26,14.0,18.41,Jan-27,42.0,17.75,74,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,ATCOA,21.70,25.33,194.60,Dec-26,14.0,22.29,Jan-27,42.0,21.55,130,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,AXFO,16.68,16.65,278.82,Dec-26,14.0,18.36,Jan-27,42.0,16.23,135,NordicDerivatives-pretrade-2026-12-04T1724
@@ -6820,7 +6820,7 @@ date,underlying,svix30,atm30,spot,near_expiry,near_days,near_vol,next_expiry,nex
 2026-12-04,HEXB,23.87,22.54,111.03,Dec-26,14.0,24.83,Jan-27,42.0,23.62,169,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,HMB,19.07,19.61,180.75,30-Dec-26,26.0,19.97,Jan-27,42.0,17.28,183,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,HOLMB,19.12,18.84,287.70,Dec-26,14.0,19.89,Jan-27,42.0,18.92,136,NordicDerivatives-pretrade-2026-12-04T1724
-2026-12-04,INDUC,17.58,18.63,533.61,Dec-26,14.0,18.04,Jan-27,42.0,17.47,33,NordicDerivatives-pretrade-2026-12-04T1724
+2026-12-04,INDUC,17.58,18.63,533.60,Dec-26,14.0,18.04,Jan-27,42.0,17.47,33,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,INVEB,16.77,16.37,419.13,Dec-26,14.0,17.32,Jan-27,42.0,16.63,90,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,KESKOB,7.10,19.20,25.10,Mar-27,105.0,16.34,Jun-27,196.0,17.53,19,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,KINB,29.53,28.41,73.20,Dec-26,14.0,29.89,Jan-27,42.0,29.44,154,NordicDerivatives-pretrade-2026-12-04T1724
@@ -6854,5 +6854,5 @@ date,underlying,svix30,atm30,spot,near_expiry,near_days,near_vol,next_expiry,nex
 2026-12-04,TRA,29.12,28.35,378.98,Dec-26,14.0,30.82,Jan-27,42.0,28.67,134,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,TRELB,19.12,20.44,480.00,Dec-26,14.0,19.66,Jan-27,42.0,18.98,71,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,UPM,16.88,15.47,21.43,Jan-27,42.0,21.03,Feb-27,77.0,24.91,16,NordicDerivatives-pretrade-2026-12-04T1724
-2026-12-04,VOLVB,23.50,23.59,346.01,23-Dec-26,19.0,22.78,Feb-27,77.0,24.23,181,NordicDerivatives-pretrade-2026-12-04T1724
+2026-12-04,VOLVB,23.50,23.59,346.00,23-Dec-26,19.0,22.78,Feb-27,77.0,24.23,181,NordicDerivatives-pretrade-2026-12-04T1724
 2026-12-04,VSURE,40.95,39.79,11.10,Dec-26,14.0,45.44,Jan-27,42.0,39.75,127,NordicDerivatives-pretrade-2026-12-04T1724
