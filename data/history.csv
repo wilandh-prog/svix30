@@ -4410,7 +4410,7 @@ date,underlying,svix30,atm30,spot,near_expiry,near_days,near_vol,next_expiry,nex
 2026-10-08,NOKI,53.42,62.01,102.22,Oct-26,8.0,52.24,Nov-26,43.0,53.55,96,NordicDerivatives-pretrade-2026-10-08T1724
 2026-10-08,NOKIA,58.06,68.30,102.24,29-Oct-26,21.0,59.14,06-Nov-26,29.0,58.15,51,NordicDerivatives-pretrade-2026-10-08T1724
 2026-10-08,OCTV,13.35,43.81,198.54,Dec-26,71.0,30.18,Mar-27,162.0,34.81,32,NordicDerivatives-pretrade-2026-10-08T1724
-2026-10-08,OMXS30,79326.98,17.12,3203.13,29-Oct-26,21.0,17.17,Nov-26,43.0,103594.66,421,NordicDerivatives-pretrade-2026-10-08T1724
+2026-10-08,OMXS30,,17.12,3203.13,29-Oct-26,21.0,17.17,Nov-26,43.0,,421,NordicDerivatives-pretrade-2026-10-08T1724
 2026-10-08,QTCOM,101.14,54.02,33.40,Mar-27,162.0,59.52,Jun-27,253.0,54.74,57,NordicDerivatives-pretrade-2026-10-08T1724
 2026-10-08,SAAB,44.23,45.26,585.84,06-Nov-26,29.0,44.37,Nov-26,43.0,42.97,191,NordicDerivatives-pretrade-2026-10-08T1724
 2026-10-08,SAGAB,23.70,29.03,157.40,Oct-26,8.0,22.55,Nov-26,43.0,23.82,25,NordicDerivatives-pretrade-2026-10-08T1724

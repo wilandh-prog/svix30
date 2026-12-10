@@ -126,6 +126,18 @@ def fmt(x: float, nd: int = 2) -> str:
     return "" if x is None or (isinstance(x, float) and math.isnan(x)) else f"{x:.{nd}f}"
 
 
+# Annualised vol in percent. Anything outside this range is a numerical
+# blow-up (e.g. a degenerate expiry slice), not a market value — store it as
+# blank so it never reaches the history or the charts.
+MAX_PLAUSIBLE_VOL = 300.0
+
+
+def fmt_vol(x: float | None) -> str:
+    if x is None or not math.isfinite(x) or not (0 < x <= MAX_PLAUSIBLE_VOL):
+        return ""
+    return fmt(x)
+
+
 def render_site(history: list[dict], term_structure: list[dict],
                 meta: dict, singles: list[dict],
                 singles_history: dict[str, list]) -> None:
@@ -194,15 +206,15 @@ def main() -> int:
         return {
             "date": trade_date.isoformat(),
             "underlying": underlying,
-            "svix30": fmt(res.value),
-            "atm30": fmt(res.atm30),
+            "svix30": fmt_vol(res.value),
+            "atm30": fmt_vol(res.atm30),
             "spot": fmt(res.spot_estimate),
             "near_expiry": res.near.expiry if res.near else "",
             "near_days": fmt(res.near.days, 1) if res.near else "",
-            "near_vol": fmt(res.near.vol) if res.near else "",
+            "near_vol": fmt_vol(res.near.vol) if res.near else "",
             "next_expiry": res.next.expiry if res.next else "",
             "next_days": fmt(res.next.days, 1) if res.next else "",
-            "next_vol": fmt(res.next.vol) if res.next else "",
+            "next_vol": fmt_vol(res.next.vol) if res.next else "",
             "n_options": str(sum(s.n_options for s in res.slices)),
             "file": file_name,
         }
